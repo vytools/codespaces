@@ -1,0 +1,18 @@
+{
+    "name": "LandLeveling C++",
+    "image": "vytools/code-runner:1.0.2",
+    "containerUser": "user",
+    "remoteUser": "user",
+    "updateRemoteUserUID": true,
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "vytools.vylink",
+                "ms-vscode.cpptools"
+            ]
+        }
+    },
+    "containerEnv": {
+        "VY_CODESPACE": "1"
+    }
+}
