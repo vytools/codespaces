@@ -1,0 +1,18 @@
+{
+    "name": "vBots Python",
+    "image": "vytools/code-runner:1.0.0",
+    "containerUser": "user",
+    "remoteUser": "user",
+    "updateRemoteUserUID": true,
+    "customizations": {
+        "vscode": {
+            "extensions": [
+                "vytools.vylink",
+                "ms-python.python"
+            ]
+        }
+    },
+    "containerEnv": {
+        "VY_CODESPACE": "1"
+    }
+}
